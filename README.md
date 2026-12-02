@@ -130,24 +130,20 @@ A curated list of the best open-source accounts receivable (AR) reminder & dunni
 
 
 
+## Sector Overview & Market Dynamics
+
+The global Accounts Receivable (AR) automation software market is valued at approximately **$3.0B–$4.88B** in 2025 and is projected to reach **$3.4B–$5.54B** in 2026 (growing at an 11%–13%+ CAGR). The sector is **moderately concentrated at the top**—with major ERP suites and enterprise AR specialists capturing large deployments—while remaining **highly fragmented** across SME-focused niche providers, regional e-invoicing compliance tools, and AI-driven startups.
+
 ## SaaS / Hosted Platforms
 
-
-
-* [Xero Invoice Reminders](https://xero.com) - Built-in cloud accounting feature that automatically emails customizable payment reminders before and after invoice due dates with embedded pay-now links.
-
-* [Chaser](https://chaserhq.com) - Dedicated cloud credit control and accounts receivable automation software featuring personalized email/SMS payment reminders, payer behavior insights, and debt collection services.
-
-* [Upflow](https://upflow.io) - Modern accounts receivable and financial relationship management platform offering automated collection workflows, customer payment portals, and DSO analytics.
-
-* [Invoiced (Flywire)](https://invoiced.com) - Automated accounts receivable and B2B billing platform providing smart chasing sequences, AutoPay, and self-service customer payment portals.
-
-* [Kolleno](https://kolleno.com) - AI-powered accounts receivable, credit control, and collections management platform unifying email, SMS, phone tasks, and reconciliation.
-
-* [YayPay (Quadient AR)](https://quadient.com) - Predictive AR automation and collections platform using machine learning to forecast payer behavior and automate personalized dunning workflows.
-
-* [FreshBooks](https://freshbooks.com) - Cloud invoicing and accounting software for freelancers and small businesses featuring automated late payment reminders and automatic late fee calculations.
-
-* [QuickBooks Online (Automated Invoice Reminders)](https://intuit.com) - Cloud small-business accounting platform offering scheduled pre-due and overdue email invoice reminders with integrated QuickBooks Payments links.
-
-* [Wave Accounting](https://waveapps.com) - Cloud small-business invoicing and accounting software featuring automated payment reminders and online card/bank payment collection.
+| Platform | Description | Starting / Tier Pricing | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| [QuickBooks Online (Automated Invoice Reminders)](https://intuit.com) | Cloud small-business accounting platform offering scheduled pre-due and overdue email invoice reminders with integrated QuickBooks Payments links. | **$0/mo** (Free), **$20/mo** (Solopreneur), **$38/mo** (Simple Start), **$85/mo** (Essentials) | Free tier (1 bank connection, basic invoicing); **30-day free trial** on paid plans | **$21.45B** annual revenue (Intuit FY26) |
+| [Xero Invoice Reminders](https://xero.com) | Built-in cloud accounting feature that automatically emails customizable payment reminders before and after invoice due dates with embedded pay-now links. | **$27/mo** (Early), **$59/mo** (Growing), **$97/mo** (Established) | **30-day free trial** (full features, no credit card required; no permanent free tier) | **$2.8B** annual revenue (~$8B–$13B market cap) |
+| [Wave Accounting](https://waveapps.com) | Cloud small-business invoicing and accounting software featuring automated payment reminders and online card/bank payment collection. | **$0/mo** (Starter), **$19/mo** (Pro) | **Free forever** Starter plan (unlimited invoices; manual bank feeds, no receipt capture or collaborators) | **$122.7M** annual revenue (FY26; H&R Block subsidiary) |
+| [FreshBooks](https://freshbooks.com) | Cloud invoicing and accounting software for freelancers and small businesses featuring automated late payment reminders and automatic late fee calculations. | **$23/mo** (Lite, 5 clients), **$43/mo** (Plus, 50 clients), **$70/mo** (Premium, unlimited) | **30-day free trial** (no credit card required; no permanent free tier) | **~$55M–$80M+** est. annual revenue ($1.0B–$1.1B valuation) |
+| [Invoiced (Flywire)](https://invoiced.com) | Automated accounts receivable and B2B billing platform providing smart chasing sequences, AutoPay, and self-service customer payment portals. | Quote-based (custom pricing by invoice volume & ERP integrations) | **No self-serve free trial** (custom demo & sandbox/POC via sales) | **$55M** acquisition valuation (Flywire) |
+| [YayPay (Quadient AR)](https://quadient.com) | Predictive AR automation and collections platform using machine learning to forecast payer behavior and automate personalized dunning workflows. | **~$500+/mo** est. entry (quote-based by AR volume & ERP integrations) | **No self-serve free trial** (custom demo & walkthrough via sales) | **~$10M+** target customer segment (Quadient subsidiary) |
+| [Kolleno](https://kolleno.com) | AI-powered accounts receivable, credit control, and collections management platform unifying email, SMS, phone tasks, and reconciliation. | **$650/user/mo** (BusinessPay), **$1,245/user/mo** (Business Plus) | **Free trial** available on entry-level BusinessPay tier (no permanent free tier) | **~$9.5M** est. annual revenue ($5.3M funding) |
+| [Upflow](https://upflow.io) | Modern accounts receivable and financial relationship management platform offering automated collection workflows, customer payment portals, and DSO analytics. | **$0/mo** (Discover), quote-based paid tiers (Starter up to $10M invoiced rev) | **Free forever** Discover tier (basic AR visibility & dashboard; no time-bound trial for paid tiers) | **~$4M+** est. ARR ($17.9M funding) |
+| [Chaser](https://chaserhq.com) | Dedicated cloud credit control and accounts receivable automation software featuring personalized email/SMS payment reminders, payer behavior insights, and debt collection services. | **$259/mo** (Compact, <£4M rev), **$779/mo** (Core), **$1,169/mo** (Complete) | **10-day free trial** (via app marketplaces/demo; no permanent free tier) | **~$3.3M** est. ARR |
