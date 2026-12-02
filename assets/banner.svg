@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="50%" stop-color="#1e1b4b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <radialGradient id="orb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#6366f1" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="320" rx="16" fill="url(#bgGrad)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#grid)"/>
+
+  <!-- Animated Background Orbs -->
+  <circle cx="220" cy="110" r="180" fill="url(#orb1)">
+    <animate attributeName="cx" values="220;270;220" dur="10s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="110;140;110" dur="8s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="980" cy="210" r="200" fill="url(#orb2)">
+    <animate attributeName="cx" values="980;920;980" dur="12s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="210;180;210" dur="9s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Subtle Animated Accent Flow Line (behind text, near bottom) -->
+  <path d="M 100 265 Q 350 245 600 265 T 1100 265" fill="none" stroke="url(#accentLine)" stroke-width="2" stroke-dasharray="8 8">
+    <animate attributeName="stroke-dashoffset" from="0" to="-32" dur="2s" repeatCount="indefinite"/>
+  </path>
+
+  <!-- Decorative Status Dots -->
+  <circle cx="150" cy="60" r="4" fill="#38bdf8" opacity="0.6">
+    <animate attributeName="opacity" values="0.3;0.9;0.3" dur="3s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="1050" cy="70" r="4" fill="#10b981" opacity="0.6">
+    <animate attributeName="opacity" values="0.9;0.3;0.9" dur="3.5s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Foreground Title & Subtitle -->
+  <g text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+    <text x="600" y="138" font-size="44" font-weight="800" fill="#f8fafc" letter-spacing="-0.5">
+      Awesome Accounts Receivable Reminders
+    </text>
+    <text x="600" y="182" font-size="19" font-weight="400" fill="#cbd5e1">
+      Curated Open-Source &amp; SaaS AR Automation, Dunning &amp; Payment Chasing Tools
+    </text>
+    <!-- Feature Pills -->
+    <g transform="translate(600, 224)" font-size="13" font-weight="600">
+      <rect x="-275" y="-14" width="130" height="28" rx="14" fill="#1e293b" stroke="#6366f1" stroke-width="1"/>
+      <text x="-210" y="4" fill="#a5b4fc">Invoicing &amp; Billing</text>
+
+      <rect x="-130" y="-14" width="125" height="28" rx="14" fill="#1e293b" stroke="#38bdf8" stroke-width="1"/>
+      <text x="-67" y="4" fill="#7dd3fc">Dunning &amp; ERP</text>
+
+      <rect x="10" y="-14" width="130" height="28" rx="14" fill="#1e293b" stroke="#10b981" stroke-width="1"/>
+      <text x="75" y="4" fill="#6ee7b7">Multi-Channel</text>
+
+      <rect x="155" y="-14" width="120" height="28" rx="14" fill="#1e293b" stroke="#f59e0b" stroke-width="1"/>
+      <text x="215" y="4" fill="#fcd34d">SaaS &amp; Pricing</text>
+    </g>
+  </g>
+</svg>
